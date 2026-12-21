@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Sorry, I heard the alarm, muttered 'five more minutes,' "
-    "and my body processed that as 5-7 business days."
+    "Sorry, I dreamed I got up, showered, dressed, and left; "
+    "when my alarm rang, I thought 'already handled' and slept three more hours."
 )
 
 
